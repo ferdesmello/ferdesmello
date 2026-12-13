@@ -1,5 +1,5 @@
 ### Hello, digital wanderer. :)
 
-I'm studying data analysis and data science.
+I have a background in physics and astrophysics, focusing on planetary and galactic habitability.
 
-I have a background in physics and a PhD in astrophysics at the University of São Paulo, where my thesis focused on planetary and galactic habitability.
+At the moment, I'm studying AI at Univesp and software engineering at 42 SP.
